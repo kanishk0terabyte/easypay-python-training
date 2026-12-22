@@ -12,10 +12,10 @@ Weekly Python practice exercises, mini-projects, and backend development tasks.
   - `02_inheritance_polymorphism.py` — `ABC` abstraction, hierarchical/multilevel inheritance, `super()`, and polymorphism
   - `03_exception_handling.py` — Custom exceptions and `try-except-else-finally`
   - `04_file_handling.py` — Text and JSON file read/write/append flows
-- `05_comprehensions_lambda_gen.py` — List & dict comprehensions, `lambda`, `map`, `filter`, `reduce`, custom `sorted()`, iterators (`iter`/`next`), and generators (`yield`) with input validation.
+  - `05_comprehensions_lambda_gen.py` — List & dict comprehensions, `lambda`, `map`, `filter`, `reduce`, custom `sorted()`, iterators (`iter`/`next`), and generators (`yield`) with input validation.
 
 
 ## Next Up
 
 - OOP Library Management System mini-project
--
+
