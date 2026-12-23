@@ -14,7 +14,7 @@ Weekly Python practice exercises, mini-projects, and backend development tasks.
   - `04_file_handling.py` — Text and JSON file read/write/append flows
   - `05_comprehensions_lambda_gen.py` — List & dict comprehensions, `lambda`, `map`, `filter`, `reduce`, custom `sorted()`, iterators (`iter`/`next`), and generators (`yield`) with input validation.
     
--**Mini-Project** - OOP Library Management System ('exceptions.py','library.py','main.py') with custom exception handling and JSON persistence.
+  **Mini-Project** - OOP Library Management System ('exceptions.py','library.py','main.py') with custom exception handling and JSON persistence.
 
 ## Next Up
 
