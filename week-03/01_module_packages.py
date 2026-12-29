@@ -94,8 +94,8 @@ def main() -> None:
 
             elif choice == "7":
                 print(f"Current script __name__: {__name__}")
-                print(f"Imported math_ops __name__: {my_utils.math_ops.__name__}")
-                print(f"Imported text_ops __name__: {txt.__name__}")
+                print(f"Imported math_op __name__: {my_utils.math_op.__name__}")
+                print(f"Imported text_op __name__: {txt.__name__}")
 
             elif choice == "0":
                 print("Exiting program. Goodbye!")
