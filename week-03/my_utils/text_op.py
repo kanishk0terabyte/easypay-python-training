@@ -1,12 +1,12 @@
 
 
 def clean_name(name: str) -> str:
-    """Remove extra spaces and convert to Title Case."""
+   
     return " ".join(name.strip().split()).title()
 
 
 def mask_email(email: str) -> str:
-    """Mask email username for privacy (e.g., ka***@company.com)."""
+    
     if "@" not in email:
         raise ValueError("Invalid email address.")
     username, domain = email.split("@", 1)
