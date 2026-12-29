@@ -1,4 +1,3 @@
-"""Week 3: Dynamic CLI demonstrating custom modules, packages, and import styles."""
 
 # 1. Standard module import from a package
 import my_utils.math_op
